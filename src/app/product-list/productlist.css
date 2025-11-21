@@ -1,0 +1,96 @@
+body{
+    background-image: url("Dark Coding 🌙💻.jpg");
+    position:sticky
+    
+
+}
+
+
+
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  max-width: 300px;
+  margin: 20px auto;
+  text-align: center;
+  font-family: arial;
+  z-index: -1;
+  width: 100% auto;
+  height: 150px auto;
+  border: none;
+  border-radius: 0;
+  background-position:center;
+}
+
+
+
+.card-label {
+  outline: 10;
+  padding: 12px;
+  color: rgb(250, 247, 247);
+  background-image: linear-gradient(to bottom, rgb(19, 5, 145), rgb(92, 31, 167));
+  text-align: center;
+  cursor: pointer;
+  max-width: 100%;
+  font-size: 18px;
+  
+}
+
+.card-link:hover {
+  opacity: 0.5;
+  background-image: linear-gradient(to bottom, rgb(19, 5, 145), rgb(92, 31, 167));
+  cursor: pointer;
+  transition: background-color 0.3s ease; 
+
+}
+
+.card-link{
+
+  outline: 10;
+  padding: 12px;
+  color: rgb(250, 247, 247);
+  background-color: black;
+  text-align: center;
+  cursor: pointer;
+  max-width: 100%;
+  font-size: 18px;
+
+}
+
+.card-number{
+  outline: 10;
+  padding: 12px;
+  color: rgb(250, 247, 247);
+  background-color: green;
+  text-align: center;
+  cursor: pointer;
+  max-width: 100%;
+  font-size: 18px;
+  
+
+}
+
+.card:hover{
+opacity: 0.5;
+cursor: pointer;
+transition: background-color 0.3s ease; 
+
+}
+
+
+.ion-blockquote{
+ font-size: 2em;
+  font-family:monospace, Bold;
+  color:rgb(24, 161, 220);
+  border: 10px auto, aquamarine;
+
+
+}
+
+
+.large-quote {
+  font-size: 2em;
+  font-family:monospace, Bold;
+  color:rgb(24, 161, 220);
+  border: 10px;
+}
